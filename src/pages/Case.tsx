@@ -60,7 +60,7 @@ function Sheet({
   return (
     <div className="fixed inset-0 z-50 flex items-end justify-center sm:items-center">
       <button type="button" aria-label="닫기" className="absolute inset-0 bg-black/70 backdrop-blur-sm" onClick={onClose} />
-      <div className="glass animate-rise relative z-10 max-h-[86dvh] w-full overflow-y-auto rounded-t-2xl border border-white/10 px-4 pb-6 pt-4 sm:max-w-[560px] sm:rounded-2xl">
+      <div className="relative z-10 max-h-[86dvh] w-full overflow-y-auto rounded-t-2xl border border-white/12 bg-[#0e0e17] px-4 pb-6 pt-4 shadow-[0_30px_90px_rgba(0,0,0,0.85)] sm:max-w-[560px] sm:rounded-2xl">
         <div className="mx-auto mb-3 h-1 w-10 rounded-full bg-white/15 sm:hidden" />
         <div className="flex items-center justify-between gap-3">
           <h3 className="text-[15px] font-black text-cream">{title}</h3>
@@ -82,7 +82,7 @@ function Transcript({ state, data, accent }: { state: GameState; data: CaseData;
   }, [state.log.length])
 
   return (
-    <div className="panel h-[clamp(180px,32dvh,300px)] overflow-y-auto px-3 py-3 lg:h-[clamp(260px,42dvh,430px)]">
+    <div className="panel h-[clamp(150px,23dvh,240px)] overflow-y-auto px-3 py-3 lg:h-[clamp(260px,42dvh,430px)]">
       <div className="space-y-2">
         {state.log.map((entry) => {
           if (entry.kind === 'system') {

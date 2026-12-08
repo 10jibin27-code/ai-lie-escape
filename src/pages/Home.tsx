@@ -92,8 +92,7 @@ export default function Home() {
 
             <p className="mt-6 max-w-[520px] text-[15px] leading-relaxed text-cream/60 sm:text-[16px]">
               {HERO.sub}
-              <br className="hidden sm:block" />
-              3초 만에 지목된 당신, 상대의 심박에서 답을 찾아야 한다.
+              <span className="mt-1 block">3초 만에 지목된 당신, 상대의 심박에서 답을 찾아야 한다.</span>
             </p>
 
             <div className="mt-7 flex flex-wrap items-center gap-3">
@@ -122,7 +121,7 @@ export default function Home() {
           </div>
 
           {/* 히어로 목업 */}
-          <div className="relative mx-auto w-full max-w-[380px] lg:max-w-none">
+          <div className="relative mx-auto hidden w-full max-w-[380px] sm:block lg:max-w-none">
             <div className="absolute -inset-4 rounded-[28px] bg-gradient-to-br from-amber/15 via-transparent to-ice/10 blur-2xl" />
             <div className="panel relative overflow-hidden rounded-[22px] p-2.5">
               <div className="flex items-center justify-between px-1.5 pb-2">
