@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      @font-face {
+        font-family: "Pretendard";
+        font-weight: 900;
+        src: url("/fonts/Pretendard-Black.woff2") format("woff2");
+      }
+      @font-face {
+        font-family: "Pretendard";
+        font-weight: 700;
+        src: url("/fonts/Pretendard-Bold.woff2") format("woff2");
+      }
+      @font-face {
+        font-family: "Pretendard";
+        font-weight: 400;
+        src: url("/fonts/Pretendard-Regular.woff2") format("woff2");
+      }
+      * { box-sizing: border-box; margin: 0; }
+      body {
+        width: 1200px;
+        height: 630px;
+        background: #07070c;
+        color: #f5f1e8;
+        font-family: "Pretendard", sans-serif;
+        overflow: hidden;
+        position: relative;
+      }
+      .grid {
+        position: absolute; inset: 0;
+        background-image: linear-gradient(to right, rgba(255,255,255,.045) 1px, transparent 1px),
+          linear-gradient(to bottom, rgba(255,255,255,.045) 1px, transparent 1px);
+        background-size: 58px 58px;
+        opacity: .55;
+      }
+      .glow {
+        position: absolute; width: 720px; height: 720px; border-radius: 50%;
+        background: radial-gradient(closest-side, rgba(255,182,92,.22), transparent 72%);
+        right: -140px; top: -220px;
+      }
+      .glow2 {
+        position: absolute; width: 520px; height: 520px; border-radius: 50%;
+        background: radial-gradient(closest-side, rgba(61,43,255,.18), transparent 70%);
+        left: -160px; bottom: -260px;
+      }
+      .wrap { position: relative; padding: 60px 64px; height: 100%; display: flex; flex-direction: column; }
+      .eyebrow { display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 700; letter-spacing: .18em; color: #ffb65c; }
+      .dot { width: 7px; height: 7px; border-radius: 50%; background: #ffb65c; box-shadow: 0 0 12px #ffb65c; }
+      h1 { font-size: 88px; line-height: 1.02; letter-spacing: -.05em; margin-top: 26px; font-weight: 900; }
+      h1 em { color: #ffb65c; font-style: normal; }
+      p.sub { margin-top: 22px; font-size: 23px; color: rgba(245,241,232,.62); font-weight: 400; }
+      .tags { margin-top: 26px; display: flex; gap: 10px; }
+      .tag { border: 1px solid rgba(255,255,255,.14); border-radius: 99px; padding: 9px 16px; font-size: 15px; color: rgba(245,241,232,.6); font-weight: 700; }
+      .card {
+        position: absolute; right: 64px; top: 128px; width: 330px;
+        border: 1px solid rgba(255,255,255,.16); border-radius: 20px;
+        background: linear-gradient(180deg, #17141f, #08070c);
+        padding: 22px 24px;
+        box-shadow: 0 40px 90px -40px #000;
+        transform: rotate(2deg);
+      }
+      .card .k { font-size: 10px; letter-spacing: .22em; color: #ffb65c; font-weight: 700; }
+      .card h2 { font-size: 21px; margin-top: 8px; letter-spacing: -.02em; }
+      .row { display: flex; align-items: flex-end; justify-content: space-between; margin-top: 12px; }
+      .grade { font-size: 96px; font-weight: 900; line-height: .85; color: #4ee8c4; text-shadow: 0 0 40px rgba(78,232,196,.4); }
+      .stat { text-align: right; font-size: 11px; color: rgba(255,255,255,.4); }
+      .stat b { display: block; font-size: 19px; color: #f5f1e8; margin-top: 3px; }
+      .wave { margin-top: 16px; border-top: 1px solid rgba(255,255,255,.1); padding-top: 12px; }
+      .foot { margin-top: auto; display: flex; align-items: center; justify-content: space-between; font-size: 15px; color: rgba(245,241,232,.36); }
+      .foot b { color: #ffb65c; letter-spacing: .04em; }
+    </style>
+  </head>
+  <body>
+    <div class="grid"></div>
+    <div class="glow"></div>
+    <div class="glow2"></div>
+    <div class="wrap">
+      <div class="eyebrow"><span class="dot"></span>AI 보안관 NOA · 판정실 07</div>
+      <h1>심박은 <em>거짓말</em>을<br />못 한다</h1>
+      <p class="sub">AI 보안관이 널 가뒀다. 범인의 BPM을 읽고 탈출해.</p>
+      <div class="tags">
+        <span class="tag">사건 3종</span>
+        <span class="tag">히든 엔딩</span>
+        <span class="tag">3~5분</span>
+        <span class="tag">무료 · 설치 없음</span>
+      </div>
+
+      <div class="card">
+        <p class="k">NOA // VERDICT</p>
+        <h2>B-12 택배함 증발</h2>
+        <div class="row">
+          <span class="grade">S</span>
+          <span class="stat">간파율<b>100%</b></span>
+          <span class="stat">최고 BPM<b>147</b></span>
+        </div>
+        <svg class="wave" width="282" height="52" viewBox="0 0 282 52">
+          <polyline points="0,34 24,30 44,36 62,18 78,40 94,12 108,44 124,24 140,38 158,16 172,42 190,22 206,36 224,14 240,40 258,26 282,32"
+            fill="none" stroke="#ffb65c" stroke-width="2.4" stroke-linejoin="round" />
+        </svg>
+      </div>
+
+      <div class="foot">
+        <span><b>escape.trendtopichub.com</b></span>
+        <span>#심문실탈출 · #거짓말탐지 · #심박추리</span>
+      </div>
+    </div>
+  </body>
+</html>
