@@ -4,7 +4,7 @@ export const SITE_SUB = '심박은 거짓말을 못 한다'
 export const SITE_TAGLINE = 'AI 보안관 노아의 심문실에서, 상대의 심박을 읽고 문을 여는 3분 추리 게임'
 export const CONTACT_EMAIL = '10jibin27@gmail.com'
 export const ADSENSE_CLIENT = 'ca-pub-2988340683154911'
-export const ADSENSE_SLOT = '1577792542'
+export const ADSENSE_SLOT = '6143750132'
 export const HUB_URL = 'https://hub.trendtopichub.com'
 export const STORAGE_KEY = 'lie-escape.v1'
 

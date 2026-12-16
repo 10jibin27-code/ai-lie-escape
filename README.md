@@ -94,7 +94,7 @@ export LD_LIBRARY_PATH=/workspace/.tools/chromium/xdbus/x/usr/lib/x86_64-linux-g
 - `public/ads.txt`, `robots.txt`, `sitemap.xml`(홈+사건 3+about/privacy/terms)
 - OG/Twitter 카드(`og-cover.png` 1200×630), JSON-LD `VideoGame` + `FAQPage`
 - `vercel.json`: SPA rewrite, 폰트 캐시 헤더
-- 애드센스 슬롯은 기존 `1577792542` 재사용 중 → 전용 슬롯 교체 예정
+- 애드센스 슬롯: escape 전용 단위(escape-feed `6143750132`)
 
 ## 6. 배포 준비(승인 후)
 
